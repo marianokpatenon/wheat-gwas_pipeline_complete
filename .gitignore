@@ -1,0 +1,10 @@
+# gros fichiers genotype
+data/*.ped
+data/*.map
+qc/
+results/
+figures/
+*.log
+*.nosex
+.Rhistory
+.RData
