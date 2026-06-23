@@ -1,11 +1,10 @@
-<<<<<<< HEAD
 # Pipeline GWAS blé PED/MAP → PLINK → GAPIT
 
 Ce dépôt contient un pipeline reproductible pour conduire une analyse GWAS de bout en bout à partir de fichiers **PED/MAP** de blé (un exemple de modèle d'étude parmi tent d'autre).
 
 Les fichiers fournis ici ont été préparés pour tes données :
-- `geno420K_SNP_OTV_2023_wp2_ext_BS-Wheat selected(1).ped`
-- `geno420K_SNP_OTV_2023_wp2_ext_BS-Wheat selected(1).map`
+- `geno420K_SNP_OTV.ped`
+- `geno420K_SNP_OTV.map`
 
 Dans le fichier `.map`, les SNP sont au format PLINK classique `CHR SNP genetic_distance BP`, par exemple les premières lignes contiennent des marqueurs `AX-*` avec chromosome et position. Le fichier `.map` chargé contient **715 SNP** et le `.ped` contient **282 lignées/individus**.
 
